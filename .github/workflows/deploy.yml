@@ -10,7 +10,6 @@ jobs:
   test:
     environment: testing
     env:
-      MONGODB_NAME: ${{ secrets.MONGODB_NAME }}
       MONGODB_USERNAME: krava07_db_user
       PORT: 8080
     runs-on: ubuntu-latest
