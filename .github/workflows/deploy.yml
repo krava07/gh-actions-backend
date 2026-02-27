@@ -10,7 +10,9 @@ jobs:
   test:
     environment: testing
     env:
+      MONGODB_CLUSTER_ADDRESS: cluster0.t2jwb7p.mongodb.net
       MONGODB_USERNAME: krava07_db_user
+      MONGODB_PASSWORD: NKiqzKhlXcfALTFr
       PORT: 8080
     runs-on: ubuntu-latest
     steps:
